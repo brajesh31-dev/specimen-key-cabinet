@@ -1,0 +1,3 @@
+# Verification
+
+Independent finite query/lookup oracle covers all catalogue ID/name/full-key variants, length0–4 strings over seven symbols, malformed inputs, bounds and four scopes. Exact apply results, ambiguity, outside and suggestions are asserted. Hosted eight journeys navigate actual home, inspect input.list and option values, native pattern/required/maxlength, filter, blocked drafts, exact SVG states, keyboard Enter/custom and max typing, undo/reset, all routes/custom404, overflow and first-party GET-only. Platform popup appearance not assumed. Pages workflow requires verification; CodeQL full JS extraction and Actions. Actual hosted results pending.
