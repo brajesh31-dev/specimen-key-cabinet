@@ -1,0 +1,3 @@
+# Accessibility
+
+Real native text input list association with datalist; platform popup behavior varies. Explicit filter and text input labels, required/max length hints, per-field error and aria-invalid support usable correction. Native and model validity agree for ordinary user input. A plain-text catalogue list mirrors suggestions so users can type full codes directly without relying on popup availability. Form Enter is native and submission prevented, invalid Apply focuses the input. Literal result and status supplement SVG. Focus outlines, responsive controls, no automatic motion. Not a claim of universal datalist assistive-tech behavior.
